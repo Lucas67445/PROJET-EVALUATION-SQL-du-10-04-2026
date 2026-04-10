@@ -16,5 +16,12 @@
 
         <button type="submit">Ajouter</button>
     </form>
+    
+    <title>Tableau de tâches</title>
+    <form method="post">
+        <input type="text" name="task" placeholder="Nouvelle tâche..." required>
+        <button type="submit">Ajouter</button>
+    </form>
+
 </body>
 </html>
