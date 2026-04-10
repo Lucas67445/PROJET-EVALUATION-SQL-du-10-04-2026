@@ -1,23 +1,20 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Formulaire de contact</title>
+    <title>Formulaire d'ajout de tâche</title>
 </head>
 <body>
-    <form method="POST" action="traitement.php">
-        <label for="nom">Nom :</label>
-        <input type="text" id="nom" name="nom">
+    <h1>Ajouter une tâche</h1>
+    <form action="add.php"method="POST">
+        <label for="task">Nom de la tâche:</label>
+        <input type="text" id="task" name="task">
+        <br><br>
 
-        <label for="email">Email :</label>
-        <input type="email" id="email" name="email">
+        <label for="due_date">Date d'échéance :</label>
+        <input type="date" id="due_date" name="due_date" required>
+        <br><br>
 
-        <label for="objet">Objet :</label>
-        <input type="text" id="objet" name="objet" >
-
-        <label for="message">Message :</label>
-        <textarea id="message" name="message" ></textarea>
-
-        <button type="submit">Envoyer</button>
+        <button type="submit">Ajouter</button>
     </form>
 </body>
 </html>
